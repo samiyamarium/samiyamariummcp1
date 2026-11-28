@@ -1,0 +1,8 @@
+src/
+node_modules/
+package.json
+package-lock.json
+tsconfig.json
+mcp-skill.md
+mskill.md
+.git/
