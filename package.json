@@ -1,18 +1,12 @@
 {
-  "name": "mcp-engineer-marium",
-  "version": "1.0.0",
-  "type": "module",
-  "scripts": {
-    "dev": "tsx src/index.ts",
-    "test": "tsx src/test-client.ts"
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "types": ["node"],
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true
   },
-  "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.12.0",
-    "zod": "^3.24.0"
-  },
-  "devDependencies": {
-    "@types/node": "^22.20.7",
-    "tsx": "^4.19.0",
-    "typescript": "^5.7.0"
-  }
+  "include": ["src/**/*"]
 }
